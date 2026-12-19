@@ -1,4 +1,10 @@
-# powerbi-dashboard-portfolio
+<p align="center">
+  <img src="screenshots/dashboard-overview.png"
+       alt="iPhone Sales Analysis Dashboard"
+       width="100%">
+</p>
+
+# 📱 iPhone Sales Analysis Dashboard# powerbi-dashboard-portfolio
 📌 Project Overview
 
 An interactive iPhone Sales Analysis Dashboard developed using Microsoft Power BI to analyze iPhone sales performance and explore sales trends through data visualization.
